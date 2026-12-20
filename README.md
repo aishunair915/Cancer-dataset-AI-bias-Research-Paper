@@ -7,7 +7,7 @@ This manuscript examines how underrepresentation of women, people of color, and 
 
 ## Paper
 
-[AI in relation with cancer patients - Research Paper.pdf](AI%20in%20relation%20with%20cancer%20patients%20-%20Research%20Paper.pdf)
+[paper.pdf](paper.pdf)
 
 ## Summary
 
